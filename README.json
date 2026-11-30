@@ -23,7 +23,7 @@
                     "open_issues": 16,
                     "owner": "redux-saga",
                     "repo": "redux-saga",
-                    "stars": 22410,
+                    "stars": 22408,
                     "topics": [
                       "effects",
                       "middleware",
@@ -2086,7 +2086,7 @@
                     "id": 459628681,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T21:59:40Z",
+                    "last_commit": "2026-11-29T22:00:03Z",
                     "open_issues": 32,
                     "owner": "karimhabush",
                     "repo": "cyberowl",
@@ -2548,14 +2548,14 @@
                   "repo_info": {
                     "archived": false,
                     "description": "Anime themes API.",
-                    "homepage": "https://anusic-api.herokuapp.com/api/v1/",
+                    "homepage": "http://anusic.ouss.es/",
                     "id": 275595722,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T15:47:53Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-11-30T15:22:15Z",
+                    "open_issues": 2,
                     "owner": "eoussama",
-                    "repo": "anusic-api",
+                    "repo": "anusic",
                     "stars": 5,
                     "topics": [
                       "anime",
@@ -2787,13 +2787,13 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "Real-time Apache-2.0 people & object tracking — ONNX RT-DETRv2/RF-DETR/D-FINE, ByteTrack/BoT-SORT, natural-language Track Card search, visual debugger, floorplan homography & WebGPU playground.",
+                    "description": "All-in-one local tool for tracking, searching, and analyzing video (Apache-2.0): one-command ONNX/CUDA/TensorRT tracking, Parquet exports, line counting, text search, visual inspector, floorplan & WebGPU demo.",
                     "homepage": "https://obendidi.github.io/trackflow/",
                     "id": 98413813,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T11:44:18Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T12:00:42Z",
+                    "open_issues": 1,
                     "owner": "obendidi",
                     "repo": "trackflow",
                     "stars": 525,
@@ -3304,7 +3304,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:55:36.123Z",
+    "last_updated": "2026-11-30T18:08:24.307Z",
     "original_repository_info": {
       "archived": false,
       "description": "👩‍💻 🇲🇦List of awesome Moroccan things for developers  🇲🇦👨🏻‍💻",
