@@ -23,7 +23,7 @@
                     "open_issues": 16,
                     "owner": "redux-saga",
                     "repo": "redux-saga",
-                    "stars": 22408,
+                    "stars": 22407,
                     "topics": [
                       "effects",
                       "middleware",
@@ -1383,7 +1383,7 @@
                     "open_issues": 30,
                     "owner": "rashidlaasri",
                     "repo": "LaravelInstaller",
-                    "stars": 1927,
+                    "stars": 1926,
                     "topics": [
                       "laravel",
                       "laravel-installer"
@@ -2060,7 +2060,7 @@
                     "open_issues": 3,
                     "owner": "yezz123",
                     "repo": "authx",
-                    "stars": 1202,
+                    "stars": 1201,
                     "topics": [
                       "authentification",
                       "authorization",
@@ -2086,7 +2086,7 @@
                     "id": 459628681,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T22:00:03Z",
+                    "last_commit": "2026-12-01T05:22:13Z",
                     "open_issues": 32,
                     "owner": "karimhabush",
                     "repo": "cyberowl",
@@ -2206,7 +2206,7 @@
                     "id": 517756908,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T23:41:44Z",
+                    "last_commit": "2026-12-01T08:13:58Z",
                     "open_issues": 3,
                     "owner": "yezz123",
                     "repo": "ormdantic",
@@ -2552,8 +2552,8 @@
                     "id": 275595722,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T15:22:15Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-11-30T19:04:05Z",
+                    "open_issues": 0,
                     "owner": "eoussama",
                     "repo": "anusic",
                     "stars": 5,
@@ -2792,8 +2792,8 @@
                     "id": 98413813,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T12:00:42Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-12-01T16:00:51Z",
+                    "open_issues": 0,
                     "owner": "obendidi",
                     "repo": "trackflow",
                     "stars": 525,
@@ -3304,7 +3304,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T18:08:24.307Z",
+    "last_updated": "2026-12-02T00:58:48.411Z",
     "original_repository_info": {
       "archived": false,
       "description": "👩‍💻 🇲🇦List of awesome Moroccan things for developers  🇲🇦👨🏻‍💻",
@@ -3316,7 +3316,7 @@
       "open_issues": 2,
       "owner": "geeksblabla",
       "repo": "awesome-morocco",
-      "stars": 754,
+      "stars": 755,
       "topics": [
         "awesome-list",
         "morocco"
