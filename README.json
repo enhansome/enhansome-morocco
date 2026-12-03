@@ -20,7 +20,7 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-11-29T14:12:41Z",
-                    "open_issues": 16,
+                    "open_issues": 17,
                     "owner": "redux-saga",
                     "repo": "redux-saga",
                     "stars": 22407,
@@ -1291,7 +1291,7 @@
                     "language": "Java",
                     "license": null,
                     "last_commit": "2024-04-05T17:01:17Z",
-                    "open_issues": 20,
+                    "open_issues": 19,
                     "owner": "medyo",
                     "repo": "android-about-page",
                     "stars": 2024,
@@ -2086,7 +2086,7 @@
                     "id": 459628681,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T05:22:13Z",
+                    "last_commit": "2026-12-02T12:48:54Z",
                     "open_issues": 32,
                     "owner": "karimhabush",
                     "repo": "cyberowl",
@@ -2792,7 +2792,7 @@
                     "id": 98413813,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T16:00:51Z",
+                    "last_commit": "2026-12-02T22:48:53Z",
                     "open_issues": 0,
                     "owner": "obendidi",
                     "repo": "trackflow",
@@ -3304,7 +3304,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:58:48.411Z",
+    "last_updated": "2026-12-03T06:05:07.349Z",
     "original_repository_info": {
       "archived": false,
       "description": "👩‍💻 🇲🇦List of awesome Moroccan things for developers  🇲🇦👨🏻‍💻",
@@ -3316,7 +3316,7 @@
       "open_issues": 2,
       "owner": "geeksblabla",
       "repo": "awesome-morocco",
-      "stars": 755,
+      "stars": 756,
       "topics": [
         "awesome-list",
         "morocco"
