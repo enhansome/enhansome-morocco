@@ -19,11 +19,11 @@
                     "id": 47071941,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T14:12:41Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-12-28T23:51:35Z",
+                    "open_issues": 22,
                     "owner": "redux-saga",
                     "repo": "redux-saga",
-                    "stars": 22407,
+                    "stars": 22388,
                     "topics": [
                       "effects",
                       "middleware",
@@ -80,7 +80,7 @@
                     "open_issues": 0,
                     "owner": "smakosh",
                     "repo": "gatsby-portfolio-dev",
-                    "stars": 822,
+                    "stars": 821,
                     "topics": [
                       "a11y",
                       "gatsby",
@@ -529,67 +529,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "vue-dropify",
-                  "description": "Dropify build for vuejs framework. by @khofaai",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A Simple image dropzone component for Vuejs ",
-                    "homepage": null,
-                    "id": 139869704,
-                    "language": "Vue",
-                    "license": "MIT",
-                    "last_commit": "2022-09-16T05:40:16Z",
-                    "open_issues": 3,
-                    "owner": "khofaai",
-                    "repo": "vue-dropify",
-                    "stars": 17,
-                    "topics": [
-                      "component",
-                      "dropify",
-                      "dropzone",
-                      "image",
-                      "javascript",
-                      "vue",
-                      "vuejs",
-                      "vuejs-components"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T18:07:07.603Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "eo-translatorjs",
-                  "description": "Lightweight translation library for the web. by @EOussama",
-                  "children": [],
-                  "repo_info": {
-                    "archived": true,
-                    "description": "A simple javascript library for translating web content.",
-                    "homepage": "http://eo-translatorjs.ouss.es/",
-                    "id": 145248037,
-                    "language": "JavaScript",
-                    "license": "MIT",
-                    "last_commit": "2026-10-26T16:43:51Z",
-                    "open_issues": 0,
-                    "owner": "eoussama",
-                    "repo": "eo-translatorjs",
-                    "stars": 17,
-                    "topics": [
-                      "default-language",
-                      "dictionary",
-                      "eo-translatorjs",
-                      "javascript-library",
-                      "node-package",
-                      "text-translation",
-                      "translate",
-                      "translator-js",
-                      "translatorjs"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T18:07:07.603Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Before-Effect-Slider",
                   "description": "A fully customizable before and after comparison plugin in pure JavaScript. by @aminejafur",
                   "children": [],
@@ -625,7 +564,7 @@
                     "open_issues": 4,
                     "owner": "Zizwar",
                     "repo": "mushaf-mauri",
-                    "stars": 16,
+                    "stars": 17,
                     "topics": [
                       "bookmarks",
                       "books",
@@ -641,6 +580,67 @@
                       "tamazight",
                       "tifinagh",
                       "warsh"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T18:07:07.603Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "vue-dropify",
+                  "description": "Dropify build for vuejs framework. by @khofaai",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A Simple image dropzone component for Vuejs ",
+                    "homepage": null,
+                    "id": 139869704,
+                    "language": "Vue",
+                    "license": "MIT",
+                    "last_commit": "2022-09-16T05:40:16Z",
+                    "open_issues": 3,
+                    "owner": "khofaai",
+                    "repo": "vue-dropify",
+                    "stars": 16,
+                    "topics": [
+                      "component",
+                      "dropify",
+                      "dropzone",
+                      "image",
+                      "javascript",
+                      "vue",
+                      "vuejs",
+                      "vuejs-components"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T18:07:07.603Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "eo-translatorjs",
+                  "description": "Lightweight translation library for the web. by @EOussama",
+                  "children": [],
+                  "repo_info": {
+                    "archived": true,
+                    "description": "A simple javascript library for translating web content.",
+                    "homepage": "http://eo-translatorjs.ouss.es/",
+                    "id": 145248037,
+                    "language": "JavaScript",
+                    "license": "MIT",
+                    "last_commit": "2026-10-26T16:43:51Z",
+                    "open_issues": 0,
+                    "owner": "eoussama",
+                    "repo": "eo-translatorjs",
+                    "stars": 16,
+                    "topics": [
+                      "default-language",
+                      "dictionary",
+                      "eo-translatorjs",
+                      "javascript-library",
+                      "node-package",
+                      "text-translation",
+                      "translate",
+                      "translator-js",
+                      "translatorjs"
                     ]
                   },
                   "first_seen": "2026-08-28T18:07:07.603Z"
@@ -802,7 +802,7 @@
                     "id": 349475863,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2024-01-12T19:13:33Z",
+                    "last_commit": "2026-12-28T23:53:04Z",
                     "open_issues": 0,
                     "owner": "FxOmar",
                     "repo": "Nixify",
@@ -828,7 +828,7 @@
                     "id": 131657987,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-10-26T13:33:56Z",
+                    "last_commit": "2026-12-22T19:33:33Z",
                     "open_issues": 0,
                     "owner": "eoussama",
                     "repo": "eo-typewriterjs",
@@ -1294,7 +1294,7 @@
                     "open_issues": 19,
                     "owner": "medyo",
                     "repo": "android-about-page",
-                    "stars": 2024,
+                    "stars": 2020,
                     "topics": [
                       "android",
                       "android-ui"
@@ -1318,7 +1318,7 @@
                     "open_issues": 27,
                     "owner": "medyo",
                     "repo": "Fancybuttons",
-                    "stars": 1749,
+                    "stars": 1748,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:07:07.603Z"
@@ -1346,7 +1346,7 @@
                     "open_issues": 24,
                     "owner": "zHaytam",
                     "repo": "SmartBreadcrumbs",
-                    "stars": 164,
+                    "stars": 163,
                     "topics": [
                       "asp-net-core",
                       "asp-net-core-mvc",
@@ -1383,7 +1383,7 @@
                     "open_issues": 30,
                     "owner": "rashidlaasri",
                     "repo": "LaravelInstaller",
-                    "stars": 1926,
+                    "stars": 1924,
                     "topics": [
                       "laravel",
                       "laravel-installer"
@@ -1398,26 +1398,29 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "Your All-in-One Inventory and ERP Management with Laravel TALLSTACK",
+                    "description": "Laravel TALL Stack inventory and ERP for SMEs - multi-warehouse, reports, permissions. 444 stars.",
                     "homepage": null,
                     "id": 545752823,
                     "language": "PHP",
                     "license": "MIT",
-                    "last_commit": "2026-10-31T12:57:03Z",
-                    "open_issues": 9,
+                    "last_commit": "2026-12-14T11:16:40Z",
+                    "open_issues": 11,
                     "owner": "Zakarialabib",
                     "repo": "myStockMaster",
-                    "stars": 443,
+                    "stars": 448,
                     "topics": [
                       "alpinejs",
                       "crm",
                       "erp",
                       "inventory",
+                      "inventory-management",
                       "laravel",
                       "livewire",
+                      "open-source",
                       "php",
-                      "tailwind",
-                      "tailwindcss"
+                      "self-hosted",
+                      "tailwindcss",
+                      "tall-stack"
                     ]
                   },
                   "first_seen": "2026-08-28T18:07:07.603Z"
@@ -1434,11 +1437,11 @@
                     "id": 317664140,
                     "language": "PHP",
                     "license": "MIT",
-                    "last_commit": "2026-09-02T15:53:12Z",
-                    "open_issues": 7,
+                    "last_commit": "2027-01-01T14:54:14Z",
+                    "open_issues": 6,
                     "owner": "php-flasher",
                     "repo": "php-flasher",
-                    "stars": 377,
+                    "stars": 376,
                     "topics": [
                       "flash-messages",
                       "laravel",
@@ -2056,11 +2059,11 @@
                     "id": 399171157,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T23:27:35Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-28T19:09:03Z",
+                    "open_issues": 2,
                     "owner": "yezz123",
                     "repo": "authx",
-                    "stars": 1201,
+                    "stars": 1200,
                     "topics": [
                       "authentification",
                       "authorization",
@@ -2086,11 +2089,11 @@
                     "id": 459628681,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T12:48:54Z",
+                    "last_commit": "2027-01-01T21:32:43Z",
                     "open_issues": 32,
                     "owner": "karimhabush",
                     "repo": "cyberowl",
-                    "stars": 264,
+                    "stars": 265,
                     "topics": [
                       "cisa",
                       "cve",
@@ -2113,11 +2116,11 @@
                     "id": 366633671,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-10-01T00:31:28Z",
+                    "last_commit": "2026-12-21T10:04:49Z",
                     "open_issues": 3,
                     "owner": "yezz123",
                     "repo": "ai-template",
-                    "stars": 259,
+                    "stars": 257,
                     "topics": [
                       "ai",
                       "asyncio",
@@ -2206,8 +2209,8 @@
                     "id": 517756908,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T08:13:58Z",
-                    "open_issues": 3,
+                    "last_commit": "2027-01-01T08:15:23Z",
+                    "open_issues": 2,
                     "owner": "yezz123",
                     "repo": "ormdantic",
                     "stars": 156,
@@ -2310,7 +2313,7 @@
                     "id": 221683553,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-07-02T10:07:46Z",
+                    "last_commit": "2026-12-18T09:34:02Z",
                     "open_issues": 1,
                     "owner": "CentraleNantesRobotics",
                     "repo": "ping360_sonar",
@@ -2335,7 +2338,7 @@
                     "open_issues": 1,
                     "owner": "yezz123",
                     "repo": "Athena",
-                    "stars": 48,
+                    "stars": 49,
                     "topics": [
                       "athena",
                       "flask",
@@ -2433,10 +2436,10 @@
                     "language": "Go",
                     "license": "MIT",
                     "last_commit": "2026-09-15T18:19:17Z",
-                    "open_issues": 2,
+                    "open_issues": 6,
                     "owner": "melbahja",
                     "repo": "goph",
-                    "stars": 2041,
+                    "stars": 2044,
                     "topics": [
                       "downloader",
                       "go",
@@ -2552,7 +2555,7 @@
                     "id": 275595722,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T19:04:05Z",
+                    "last_commit": "2026-12-22T18:08:03Z",
                     "open_issues": 0,
                     "owner": "eoussama",
                     "repo": "anusic",
@@ -2792,11 +2795,11 @@
                     "id": 98413813,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-02T22:48:53Z",
+                    "last_commit": "2026-12-29T12:24:18Z",
                     "open_issues": 0,
                     "owner": "obendidi",
                     "repo": "trackflow",
-                    "stars": 525,
+                    "stars": 527,
                     "topics": [
                       "botsort",
                       "bytetrack",
@@ -2965,10 +2968,10 @@
                     "language": "Astro",
                     "license": null,
                     "last_commit": "2026-03-02T15:10:22Z",
-                    "open_issues": 10,
+                    "open_issues": 11,
                     "owner": "geeksblabla",
                     "repo": "geeksblabla.community",
-                    "stars": 297,
+                    "stars": 298,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:07:07.603Z"
@@ -3304,7 +3307,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T06:05:07.349Z",
+    "last_updated": "2027-01-02T13:26:03.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "👩‍💻 🇲🇦List of awesome Moroccan things for developers  🇲🇦👨🏻‍💻",
@@ -3316,7 +3319,7 @@
       "open_issues": 2,
       "owner": "geeksblabla",
       "repo": "awesome-morocco",
-      "stars": 756,
+      "stars": 757,
       "topics": [
         "awesome-list",
         "morocco"
